@@ -168,6 +168,7 @@ name='Ptyxis Terminal'
 
 [shell]
 app-picker-layout=[{'org.gnome.Contacts.desktop': <{'position': <0>}>, 'org.gnome.Weather.desktop': <{'position': <1>}>, 'org.gnome.clocks.desktop': <{'position': <2>}>, 'org.gnome.Maps.desktop': <{'position': <3>}>, 'org.gnome.Music.desktop': <{'position': <4>}>, 'org.gnome.SimpleScan.desktop': <{'position': <5>}>, 'org.gnome.Settings.desktop': <{'position': <6>}>, 'org.gnome.Snapshot.desktop': <{'position': <7>}>, 'org.gnome.Characters.desktop': <{'position': <8>}>, 'btop.desktop': <{'position': <9>}>, 'Utilities': <{'position': <10>}>, 'com.mattjakeman.ExtensionManager.desktop': <{'position': <11>}>, 'System': <{'position': <12>}>, 'firefox.desktop': <{'position': <13>}>, 'org.gnome.Tour.desktop': <{'position': <14>}>, 'org.gnome.Yelp.desktop': <{'position': <15>}>, 'lstopo.desktop': <{'position': <16>}>, 'htop.desktop': <{'position': <17>}>, 'org.neovim.nvim.desktop': <{'position': <18>}>, 'org.gnome.Ptyxis.desktop': <{'position': <19>}>, 'qv4l2.desktop': <{'position': <20>}>, 'qvidcap.desktop': <{'position': <21>}>, 'vim.desktop': <{'position': <22>}>}]
+disable-extension-version-validation=true
 disabled-extensions=@as []
 enabled-extensions=['dash-to-dock@micxgx.gmail.com', 'user-theme@gnome-shell-extensions.gcampax.github.com', 'blur-my-shell@aunetx', 'just-perfection-desktop@just-perfection', 'rounded-window-corners@fxgn']
 welcome-dialog-last-shown-version='51.2'
