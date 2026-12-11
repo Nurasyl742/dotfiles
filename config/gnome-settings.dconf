@@ -1,0 +1,268 @@
+[Console]
+custom-font='JetBrainsMono Nerd Font 10'
+ignore-scrollback-limit=false
+last-window-fullscreen=false
+last-window-maximised=false
+last-window-size=(1250, 650)
+theme='night'
+use-system-font=false
+visual-bell=true
+
+[Contacts]
+did-initial-setup=true
+window-fullscreen=false
+window-height=600
+window-maximized=false
+window-width=800
+
+[Ptyxis]
+default-profile-uuid='c79baba2307cf9f2fefe71a86b1a7ec7'
+profile-uuids=['c79baba2307cf9f2fefe71a86b1a7ec7']
+window-size=(uint32 151, uint32 44)
+
+[Ptyxis/Profiles/c79baba2307cf9f2fefe71a86b1a7ec7]
+opacity=0.65000000000000002
+palette='xterm'
+
+[Snapshot]
+is-maximized=false
+window-height=640
+window-width=800
+
+[calculator]
+base=10
+button-mode='basic'
+history-tape=[('796×51+−6', '40590')]
+source-units=['degree']
+target-units=['radian']
+unit-category='angle'
+window-maximized=false
+window-size=(698, 616)
+
+[control-center]
+last-panel='display'
+window-state=(980, 640, false)
+
+[desktop/app-folders]
+folder-children=['System', 'Utilities', 'YaST', 'Pardus']
+
+[desktop/app-folders/folders/Pardus]
+categories=['X-Pardus-Apps']
+name='X-Pardus-Apps.directory'
+translate=true
+
+[desktop/app-folders/folders/System]
+apps=['nm-connection-editor.desktop', 'org.gnome.baobab.desktop', 'org.gnome.DiskUtility.desktop', 'org.gnome.Logs.desktop', 'org.freedesktop.MalcontentControl.desktop', 'org.gnome.SystemMonitor.desktop', 'org.gnome.tweaks.desktop']
+name='X-GNOME-Shell-System.directory'
+translate=true
+
+[desktop/app-folders/folders/Utilities]
+apps=['org.gnome.Decibels.desktop', 'org.gnome.Connections.desktop', 'org.gnome.Papers.desktop', 'org.gnome.font-viewer.desktop', 'org.gnome.Loupe.desktop', 'org.gnome.Showtime.desktop']
+name='X-GNOME-Shell-Utilities.directory'
+translate=true
+
+[desktop/app-folders/folders/YaST]
+categories=['X-SuSE-YaST']
+name='suse-yast.directory'
+translate=true
+
+[desktop/background]
+color-shading-type='solid'
+picture-options='zoom'
+picture-uri='file:///home/dori/Pictures/anime.jpg'
+picture-uri-dark='file:///home/dori/Pictures/anime.jpg'
+primary-color='#010000'
+secondary-color='#270F06'
+
+[desktop/break-reminders/eyesight]
+play-sound=true
+
+[desktop/break-reminders/movement]
+duration-seconds=uint32 300
+interval-seconds=uint32 1800
+play-sound=true
+
+[desktop/input-sources]
+mru-sources=[('xkb', 'us'), ('xkb', 'kz'), ('xkb', 'ru')]
+per-window=true
+sources=[('xkb', 'us'), ('xkb', 'kz'), ('xkb', 'ru')]
+xkb-options=['terminate:ctrl_alt_bksp']
+
+[desktop/interface]
+clock-show-weekday=true
+color-scheme='prefer-dark'
+enable-animations=true
+
+[desktop/notifications]
+application-children=['gnome-about-panel', 'firefox', 'org-gnome-epiphany']
+show-banners=true
+
+[desktop/notifications/application/firefox]
+application-id='firefox.desktop'
+
+[desktop/notifications/application/gnome-about-panel]
+application-id='gnome-about-panel.desktop'
+
+[desktop/notifications/application/org-gnome-epiphany]
+application-id='org.gnome.Epiphany.desktop'
+
+[desktop/peripherals/keyboard]
+numlock-state=true
+
+[desktop/screen-time-limits]
+daily-limit-seconds=uint32 28800
+
+[desktop/screensaver]
+color-shading-type='solid'
+picture-options='zoom'
+picture-uri='file:///usr/share/backgrounds/gnome/tubes-l.jxl'
+primary-color='#010000'
+secondary-color='#270F06'
+
+[desktop/wm/preferences]
+button-layout='appmenu:minimize,maximize,close'
+
+[epiphany/state]
+is-maximized=false
+window-size=(813, 930)
+
+[evolution]
+default-address-book='system-address-book'
+
+[gnome-system-monitor]
+current-tab='disks'
+maximized=false
+show-dependencies=false
+show-whose-processes='user'
+window-height=720
+window-width=800
+
+[gnome-system-monitor/proctree]
+col-26-visible=false
+col-26-width=0
+
+[mutter]
+center-new-windows=true
+workspaces-only-on-primary=true
+
+[nautilus/preferences]
+migrated-gtk-settings=true
+
+[nautilus/window-state]
+initial-size=(1146, 621)
+
+[settings-daemon/plugins/color]
+night-light-enabled=false
+night-light-schedule-automatic=false
+
+[settings-daemon/plugins/housekeeping]
+donation-reminder-last-shown=int64 1796898305771368
+
+[settings-daemon/plugins/media-keys]
+custom-keybindings=['/org/gnome/settings-daemon/plugins/media-keys/custom-keybindings/custom0/']
+
+[settings-daemon/plugins/media-keys/custom-keybindings/custom0]
+binding='<Primary><Alt>t'
+command='ptyxis'
+name='Ptyxis Terminal'
+
+[shell]
+app-picker-layout=[{'org.gnome.Contacts.desktop': <{'position': <0>}>, 'org.gnome.Weather.desktop': <{'position': <1>}>, 'org.gnome.clocks.desktop': <{'position': <2>}>, 'org.gnome.Maps.desktop': <{'position': <3>}>, 'org.gnome.Music.desktop': <{'position': <4>}>, 'org.gnome.SimpleScan.desktop': <{'position': <5>}>, 'org.gnome.Settings.desktop': <{'position': <6>}>, 'org.gnome.Snapshot.desktop': <{'position': <7>}>, 'org.gnome.Characters.desktop': <{'position': <8>}>, 'btop.desktop': <{'position': <9>}>, 'Utilities': <{'position': <10>}>, 'com.mattjakeman.ExtensionManager.desktop': <{'position': <11>}>, 'System': <{'position': <12>}>, 'firefox.desktop': <{'position': <13>}>, 'org.gnome.Tour.desktop': <{'position': <14>}>, 'org.gnome.Yelp.desktop': <{'position': <15>}>, 'lstopo.desktop': <{'position': <16>}>, 'htop.desktop': <{'position': <17>}>, 'org.neovim.nvim.desktop': <{'position': <18>}>, 'org.gnome.Ptyxis.desktop': <{'position': <19>}>, 'qv4l2.desktop': <{'position': <20>}>, 'qvidcap.desktop': <{'position': <21>}>, 'vim.desktop': <{'position': <22>}>}]
+disabled-extensions=@as []
+enabled-extensions=['dash-to-dock@micxgx.gmail.com', 'user-theme@gnome-shell-extensions.gcampax.github.com', 'blur-my-shell@aunetx', 'just-perfection-desktop@just-perfection', 'rounded-window-corners@fxgn']
+welcome-dialog-last-shown-version='51.2'
+
+[shell/extensions/blur-my-shell]
+pipelines={'pipeline_default': {'name': <'Default'>, 'effects': <[<{'type': <'dual_kawase_blur'>, 'id': <'effect_000000000000'>, 'params': <{'unscaled_radius': <30>, 'brightness': <0.59999999999999998>}>}>]>}, 'pipeline_default_light': {'name': <'Default (Light mode)'>, 'effects': <[<{'type': <'dual_kawase_blur'>, 'id': <'effect_default_light_blur'>, 'params': <{'unscaled_radius': <30>, 'brightness': <1>}>}>, <{'type': <'color'>, 'id': <'effect_default_light_color'>, 'params': <{'color': <(1.0, 1.0, 1.0, 0.5)>, 'blend_mode': <3>}>}>]>}, 'pipeline_liquid_glass': {'name': <'Liquid Glass'>, 'effects': <[<{'type': <'luminosity'>, 'id': <'effect_liquid_glass_luminosity'>, 'params': <{'saturation_multiplicator': <1.1000000000000001>}>}>, <{'type': <'refraction'>, 'id': <'effect_liquid_glass_refraction'>, 'params': <{'tint': <0>}>}>, <{'type': <'noise'>, 'id': <'effect_liquid_glass_noise'>, 'params': <{'noise': <0.10000000000000001>}>}>]>}, 'pipeline_vapor_glass': {'name': <'Vapor Glass'>, 'effects': <[<{'type': <'luminosity'>, 'id': <'effect_vapor_glass_luminosity'>, 'params': <{'saturation_multiplicator': <1.1000000000000001>}>}>, <{'type': <'wave'>, 'id': <'effect_vapor_glass_wave'>, 'params': <@a{sv} {}>}>, <{'type': <'refraction'>, 'id': <'effect_vapor_glass_refraction'>, 'params': <{'tint': <0>}>}>, <{'type': <'noise'>, 'id': <'effect_vapor_glass_noise'>, 'params': <{'noise': <0.10000000000000001>}>}>]>}, 'pipeline_classic_light_background': {'name': <'Classic Light Background'>, 'effects': <[<{'type': <'dual_kawase_blur'>, 'id': <'effect_classic_light_blur'>, 'params': <{'unscaled_radius': <30>, 'brightness': <0.59999999999999998>}>}>, <{'type': <'color'>, 'id': <'effect_classic_light_color'>, 'params': <{'color': <(1.0, 1.0, 1.0, 0.25)>, 'blend_mode': <17>}>}>]>}, 'pipeline_classic_dark_background': {'name': <'Classic Dark Background'>, 'effects': <[<{'type': <'dual_kawase_blur'>, 'id': <'effect_classic_dark_blur'>, 'params': <{'unscaled_radius': <30>, 'brightness': <0.59999999999999998>}>}>, <{'type': <'color'>, 'id': <'effect_classic_dark_color'>, 'params': <{'color': <(0.40000000000000002, 0.40000000000000002, 0.40000000000000002, 0.34999999999999998)>, 'blend_mode': <17>}>}>]>}, 'pipeline_562e7c5b-a7e7-46e4-a1ba-17a3979723ac': {'name': <'New pipeline'>, 'effects': <@av []>}}
+settings-version=10
+
+[shell/extensions/blur-my-shell/applications]
+blur=true
+blur-menus=true
+blur-on-overview=true
+corner-radius=14
+enable-all=true
+menu-corner-radius=15
+opacity=145
+pipeline='pipeline_vapor_glass'
+pipeline-auto-mode=false
+pipeline-dark='pipeline_default'
+pipeline-light='pipeline_default_light'
+rounded-corners=1
+static-blur=false
+unblur-when-fullscreen=true
+
+[shell/extensions/blur-my-shell/lockscreen]
+pipeline='pipeline_default'
+pipeline-auto-mode=false
+pipeline-dark='pipeline_default'
+pipeline-light='pipeline_default_light'
+
+[shell/extensions/blur-my-shell/popup]
+screenshot-corner-radius=36
+
+[shell/extensions/dash-to-dock]
+background-opacity=0.80000000000000004
+dash-max-icon-size=48
+dock-position='BOTTOM'
+extend-height=false
+height-fraction=0.90000000000000002
+icon-size-fixed=false
+multi-monitor=false
+preferred-monitor=-2
+preferred-monitor-by-connector='Virtual-1'
+preview-size-scale=0.13
+
+[shell/extensions/just-perfection]
+accent-color-icon=false
+accessibility-menu=true
+background-menu=true
+controls-manager-spacing-size=0
+dash=true
+dash-icon-size=0
+double-super-to-appgrid=true
+invert-calendar-column-items=false
+osd=true
+panel=true
+panel-in-overview=true
+ripple-box=true
+search=true
+show-apps-button=true
+startup-status=1
+support-notifier-type=1
+theme=true
+window-demands-attention-focus=false
+window-maximized-on-create=false
+window-picker-icon=true
+window-preview-caption=true
+window-preview-close-button=true
+workspace=true
+workspace-background-corner-size=0
+workspace-popup=true
+workspace-switcher-should-show=false
+workspace-thumbnail-to-main-view=false
+workspace-wrap-around=false
+workspaces-in-app-grid=true
+
+[shell/extensions/rounded-window-corners-reborn]
+border-width=-3
+settings-version=uint32 9
+skip-libhandy-app=true
+
+[shell/world-clocks]
+locations=@av []
+
+[software]
+check-timestamp=int64 1796993670
+first-run=false
+flatpak-purge-timestamp=int64 1796904098
+
+[terminal/legacy/profiles:/:b1dcc9dd-5262-4d8d-a863-c897e6d979b9]
+background-color='rgb(0,0,0)'
+bold-color-same-as-fg=true
+bold-is-bright=false
+cursor-colors-set=false
+foreground-color='rgb(0,46,244)'
+highlight-colors-set=false
+palette=['rgb(0,0,0)', 'rgb(170,0,0)', 'rgb(0,170,0)', 'rgb(170,85,0)', 'rgb(0,0,170)', 'rgb(170,0,170)', 'rgb(0,170,170)', 'rgb(170,170,170)', 'rgb(85,85,85)', 'rgb(255,85,85)', 'rgb(85,255,85)', 'rgb(255,255,85)', 'rgb(85,85,255)', 'rgb(255,85,255)', 'rgb(4,251,251)', 'rgb(255,255,255)']
+use-theme-colors=false
