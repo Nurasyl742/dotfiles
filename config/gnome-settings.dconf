@@ -268,7 +268,7 @@ skip-libhandy-app=true
 locations=@av []
 
 [software]
-check-timestamp=int64 1796993670
+check-timestamp=int64 1797064098
 first-run=false
 flatpak-purge-timestamp=int64 1796904098
 

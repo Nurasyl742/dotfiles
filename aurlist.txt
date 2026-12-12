@@ -1,7 +1,9 @@
 gnome-shell-extension-blur-my-shell
 gnome-shell-extension-burn-my-windows
+gnome-shell-extension-compiz-alike-magic-lamp-effect-git
 gnome-shell-extension-compiz-windows-effect-git
 gnome-shell-extension-dash-to-dock
+gnome-shell-extension-desktop-cube
 gnome-shell-extension-just-perfection-desktop
 gnome-shell-extension-rounded-window-corners-reborn
 yay
